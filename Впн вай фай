@@ -1,5 +1,5 @@
 {
-  "remarks": "🇪🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #7",
+  "remarks": "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2",
   "dns": {
     "servers": [
       "8.8.8.8",
@@ -51,16 +51,16 @@
   },
   "outbounds": [
     {
-      "tag": "🇪🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #7",
+      "tag": "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "94.139.255.59",
+            "address": "94.139.255.79",
             "port": 443,
             "users": [
               {
-                "id": "6a51cd68-4169-000b-b69d-e81ca5455b29",
+                "id": "27b581b3-99ba-0009-9501-f0fe43f2064b",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -72,7 +72,7 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "river-3-360.rtbcdn.ru",
+          "serverName": "river-4-402.rtbcdn.ru",
           "publicKey": "10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc",
           "shortId": "43dcff53849b81e6",
           "fingerprint": "edge",
@@ -82,34 +82,72 @@
       }
     },
     {
-      "tag": "🇪🇪 🎮 ⚡️ ⭐️ Эстония #4",
+      "tag": "🇸🇪 🎮 ⚡️ ⭐️ Швеция",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "31.77.253.136",
+            "address": "89.125.99.140",
             "port": 443,
             "users": [
               {
-                "id": "6a51cd68-4169-4f47-b69d-e81ca5455b29",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
+                "id": "27b581b3-99ba-4ee8-9501-f0fe43f2064b",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
       "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "67bc4901fb6f.j.cloudfront.hls.ttvnw.net",
-          "publicKey": "10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc",
-          "shortId": "43dcff53849b81e6",
-          "fingerprint": "edge",
-          "show": false
+        "network": "grpc",
+        "security": "tls",
+        "grpcSettings": {
+          "serviceName": "x5.lk.v1.AccountService",
+          "mode": "gun"
         },
-        "tcpSettings": {}
+        "tlsSettings": {
+          "serverName": "lk.x5.ru",
+          "fingerprint": "edge",
+          "pinnedPeerCertSha256": "E8:1F:40:BB:B2:AA:AA:4D:C4:50:06:A0:3C:BA:A4:3D:2D:62:37:C2:34:2F:A1:10:0A:97:CF:CE:F5:5F:8D:58"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇪 🎮 ⚡️ ⭐️ Швеция | Hysteria2",
+      "protocol": "hysteria",
+      "settings": {
+        "address": "89.125.99.144",
+        "port": 30443,
+        "version": 2
+      },
+      "streamSettings": {
+        "finalmask": {
+          "quicParams": {
+            "congestion": "bbr",
+            "debug": false
+          },
+          "udp": [
+            {
+              "type": "salamander",
+              "settings": {
+                "password": "5ufHeSMNZOCvfEJb-vdcRcf1rwKFISUjOEHUMdlraoo"
+              }
+            }
+          ]
+        },
+        "hysteriaSettings": {
+          "auth": "27b581b3-99ba-4ee8-9501-f0fe43f2064b",
+          "version": 2
+        },
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "hy.quattro-tech.ru",
+          "alpn": [
+            "h3"
+          ],
+          "fingerprint": "edge"
+        }
       }
     },
     {
@@ -129,8 +167,9 @@
     "probeInterval": "2m",
     "probeURL": "http://probe.invalid/",
     "subjectSelector": [
-      "🇪🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #7",
-      "🇪🇪 🎮 ⚡️ ⭐️ Эстония #4"
+      "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2",
+      "🇸🇪 🎮 ⚡️ ⭐️ Швеция",
+      "🇸🇪 🎮 ⚡️ ⭐️ Швеция | Hysteria2"
     ]
   },
   "routing": {
@@ -140,15 +179,21 @@
       {
         "tag": "bal_price",
         "selector": [
-          "🇪🇪 🎮 ⚡️ ⭐️ Эстония #4"
+          "🇸🇪 🎮 ⚡️ ⭐️ Швеция",
+          "🇸🇪 🎮 ⚡️ ⭐️ Швеция | Hysteria2"
         ],
-        "fallbackTag": "🇪🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #7",
+        "fallbackTag": "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2",
         "strategy": {
           "type": "leastLoad",
           "settings": {
             "costs": [
               {
-                "match": "🇪🇪 🎮 ⚡️ ⭐️ Эстония #4",
+                "match": "🇸🇪 🎮 ⚡️ ⭐️ Швеция | Hysteria2",
+                "regexp": false,
+                "value": 1.0E-4
+              },
+              {
+                "match": "🇸🇪 🎮 ⚡️ ⭐️ Швеция",
                 "regexp": false,
                 "value": 1.0E-6
               }
