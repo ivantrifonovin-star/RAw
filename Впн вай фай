@@ -1,5 +1,5 @@
 {
-  "remarks": "🇪🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #7",
+  "remarks": "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2",
   "dns": {
     "servers": [
       "8.8.8.8",
@@ -51,7 +51,7 @@
   },
   "outbounds": [
     {
-      "tag": "🇪🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #7",
+      "tag": "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2",
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -60,7 +60,7 @@
             "port": 443,
             "users": [
               {
-                "id": "3b27d906-96a8-000b-90a0-1773f4b2cec6",
+                "id": "763f0aed-154b-0009-afe6-5a783a7126d1",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -72,7 +72,7 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "river-3-368.rtbcdn.ru",
+          "serverName": "river-4-421.rtbcdn.ru",
           "publicKey": "10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc",
           "shortId": "43dcff53849b81e6",
           "fingerprint": "edge",
@@ -82,16 +82,16 @@
       }
     },
     {
-      "tag": "🇪🇪 🎮 ⚡️ ⭐️ Эстония #4",
+      "tag": "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2 · IPv6",
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "31.77.253.134",
+            "address": "2a0c:2b80:10:179:ede:a652:fc54:2aea",
             "port": 443,
             "users": [
               {
-                "id": "3b27d906-96a8-460a-90a0-1773f4b2cec6",
+                "id": "763f0aed-154b-0009-afe6-5a783a7126d1",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -103,13 +103,82 @@
         "network": "tcp",
         "security": "reality",
         "realitySettings": {
-          "serverName": "a4667769fd38.j.cloudfront.hls.ttvnw.net",
+          "serverName": "river-4-421.rtbcdn.ru",
           "publicKey": "10rVZPoOUP1TlQviIAsQ_jAROX0fRQxH0C92nq_zGQc",
           "shortId": "43dcff53849b81e6",
           "fingerprint": "edge",
           "show": false
         },
         "tcpSettings": {}
+      }
+    },
+    {
+      "tag": "🇸🇪 🎮 ⚡️ ⭐️ Швеция",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "185.184.24.8",
+            "port": 443,
+            "users": [
+              {
+                "id": "763f0aed-154b-4514-afe6-5a783a7126d1",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "grpc",
+        "security": "tls",
+        "grpcSettings": {
+          "serviceName": "x5.lk.v1.AccountService",
+          "mode": "gun"
+        },
+        "tlsSettings": {
+          "serverName": "lk.x5.ru",
+          "fingerprint": "edge",
+          "pinnedPeerCertSha256": "E8:1F:40:BB:B2:AA:AA:4D:C4:50:06:A0:3C:BA:A4:3D:2D:62:37:C2:34:2F:A1:10:0A:97:CF:CE:F5:5F:8D:58"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇪 🎮 ⚡️ ⭐️ Швеция | Hysteria2",
+      "protocol": "hysteria",
+      "settings": {
+        "address": "89.125.99.144",
+        "port": 30443,
+        "version": 2
+      },
+      "streamSettings": {
+        "finalmask": {
+          "quicParams": {
+            "congestion": "bbr",
+            "debug": false
+          },
+          "udp": [
+            {
+              "type": "salamander",
+              "settings": {
+                "password": "5ufHeSMNZOCvfEJb-vdcRcf1rwKFISUjOEHUMdlraoo"
+              }
+            }
+          ]
+        },
+        "hysteriaSettings": {
+          "auth": "763f0aed-154b-4514-afe6-5a783a7126d1",
+          "version": 2
+        },
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "hy.quattro-tech.ru",
+          "alpn": [
+            "h3"
+          ],
+          "fingerprint": "edge"
+        }
       }
     },
     {
@@ -129,8 +198,10 @@
     "probeInterval": "2m",
     "probeURL": "http://probe.invalid/",
     "subjectSelector": [
-      "🇪🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #7",
-      "🇪🇪 🎮 ⚡️ ⭐️ Эстония #4"
+      "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2",
+      "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2 · IPv6",
+      "🇸🇪 🎮 ⚡️ ⭐️ Швеция",
+      "🇸🇪 🎮 ⚡️ ⭐️ Швеция | Hysteria2"
     ]
   },
   "routing": {
@@ -140,15 +211,27 @@
       {
         "tag": "bal_price",
         "selector": [
-          "🇪🇪 🎮 ⚡️ ⭐️ Эстония #4"
+          "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2 · IPv6",
+          "🇸🇪 🎮 ⚡️ ⭐️ Швеция",
+          "🇸🇪 🎮 ⚡️ ⭐️ Швеция | Hysteria2"
         ],
-        "fallbackTag": "🇪🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #7",
+        "fallbackTag": "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2",
         "strategy": {
           "type": "leastLoad",
           "settings": {
             "costs": [
               {
-                "match": "🇪🇪 🎮 ⚡️ ⭐️ Эстония #4",
+                "match": "🇸🇪 🎮 ⚡️ ⭐️ LTE - Безлимитный #2 · IPv6",
+                "regexp": false,
+                "value": 0.04
+              },
+              {
+                "match": "🇸🇪 🎮 ⚡️ ⭐️ Швеция | Hysteria2",
+                "regexp": false,
+                "value": 1.0E-4
+              },
+              {
+                "match": "🇸🇪 🎮 ⚡️ ⭐️ Швеция",
                 "regexp": false,
                 "value": 1.0E-6
               }
@@ -622,27 +705,6 @@
           "domain:yandex.com.ru",
           "domain:yandex.com.tr",
           "domain:yandex.com.ua",
-          "domain:yandex.de",
-          "domain:yandex.ee",
-          "domain:yandex.eu",
-          "domain:yandex.fi",
-          "domain:yandex.fr",
-          "domain:yandex.jobs",
-          "domain:yandex.kg",
-          "domain:yandex.kz",
-          "domain:yandex.lt",
-          "domain:yandex.lv",
-          "domain:yandex.md",
-          "domain:yandex.net",
-          "domain:yandex.org",
-          "domain:yandex.pl",
-          "domain:yandex.ru",
-          "domain:yandex.st",
-          "domain:yandex.sx",
-          "domain:yandex.tj",
-          "domain:yandex.tm",
-          "domain:yandex.tr",
-          "domain:yandex.ua",
           "domain:yandex.uz",
           "domain:yandexadexchange.net",
           "domain:yandexcloud.net",
